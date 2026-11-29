@@ -60,3 +60,13 @@ practical-10:
 Summary:Kruskal’s algorithm was implemented in Python using alphabet vertices A, B, C, D, and E. The edges are sorted according to their weights, and the smallest edges are selected without creating a cycle to form the Minimum Spanning Tree.
 
 Conclusion:Thus, the Kruskal’s algorithm was successfully implemented to find the Minimum Spanning Tree (MST) of the given weighted graph. The minimum cost obtained is 16, with the selected edges A-B, B-C, B-E, and A-D.
+
+PRACTICAL-11:
+SUMMARY:The Floyd–Warshall algorithm is used to find the shortest paths between all pairs of vertices in a weighted graph.
+
+CONCLUSION:The algorithm helps determine the minimum distance between every pair of vertices in a graph.
+
+PRACTICAL-12:
+SUMMARY:The Travelling Salesman Problem finds the shortest possible route that visits every city exactly once and returns to the starting city.
+
+CONCLUSION:The program helps determine the minimum travel cost and the best route to visit all cities efficiently.
